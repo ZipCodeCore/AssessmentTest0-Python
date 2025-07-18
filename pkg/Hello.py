@@ -7,6 +7,4 @@ class Hello:
             None
         Returns:
             str: "Hello, World!"
-        """
-        n = "Hello, World!" 
-        return hello_world()
+ 
