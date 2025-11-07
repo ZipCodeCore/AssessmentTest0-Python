@@ -4,7 +4,7 @@ from pkg.Hello import Hello
 
 
 class HelloTest(unittest.TestCase):
-    def test_hello(self) -> None:
+    def test_hello(self):
         # Given
         expected = "Hello, World!"
         # When
